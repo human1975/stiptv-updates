@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "enabled": false,
-  "release_id": "9545-ce1a0325b65082237a375890ac18a60732da9c345477d80f6e967b546128c81b",
+  "enabled": true,
+  "release_id": "9565-7f5d98363fb504baae83ecb4e5829f8baa122a754af7d026e13812f87d5f30b4",
   "package_name": "apphosts.ibo.stiptvplus",
-  "latest_version_code": 9545,
-  "latest_version_name": "132",
-  "apk_url": "https://github.com/human1975/stiptv-updates/releases/download/v9545/STIPTV-Plus.apk",
+  "latest_version_code": 9565,
+  "latest_version_name": "152",
+  "apk_url": "https://github.com/human1975/stiptv-updates/releases/download/v9565/STIPTV-Plus.apk",
   "apk_url_backup": "https://dl.stiptv.xyz/STIPTV_UPDATE/STIPTV-Plus.apk",
-  "apk_url_fallback": "https://stiptv.xyz/STIPTV/apk/STIPTV-Plus-9545-ce1a0325b6508223.apk",
-  "apk_sha256": "ce1a0325b65082237a375890ac18a60732da9c345477d80f6e967b546128c81b",
-  "apk_size": 84754660,
+  "apk_url_fallback": "https://stiptv.xyz/STIPTV/apk/STIPTV-Plus-9565-7f5d98363fb504ba.apk",
+  "apk_sha256": "7f5d98363fb504baae83ecb4e5829f8baa122a754af7d026e13812f87d5f30b4",
+  "apk_size": 50584168,
   "signer_sha256": "a40da80a59d170caa950cf15c18c454d47a39b26989d8b640ecd745ba71bf5dc",
   "min_sdk": 21,
-  "release_notes": "Build 9545 (v132): early real-format badge delivery via onVideoInputFormatChanged for faster Mi Box & Google TV badges (zero guessing, zero channel-load overhead)."
+  "release_notes": "v152 (Build 9565): Zero-error OTA updater across all Android/Fire/TV versions, automatic crash and semi-crash diagnostics, aggregate watch analytics, and Event Replays auto-return to Home."
 }
