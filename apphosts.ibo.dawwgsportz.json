@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "enabled": false,
-  "release_id": "9556-d3c4f06e357887a466465d37a5205199e98d629da5e48121e3caffdaf7a72a06",
+  "release_id": "9565-e1973d5cc6df9b3ffacabcfd522b121a753c555738771396d58b12a171475553",
   "package_name": "apphosts.ibo.dawwgsportz",
-  "latest_version_code": 9556,
-  "latest_version_name": "143",
-  "apk_url": "https://github.com/human1975/stiptv-updates/releases/download/v9556/STIPTV-4K.apk",
+  "latest_version_code": 9565,
+  "latest_version_name": "152",
+  "apk_url": "https://github.com/human1975/stiptv-updates/releases/download/v9565/STIPTV-4K.apk",
   "apk_url_backup": "https://dl.stiptv.xyz/STIPTV_UPDATE/STIPTV-4K.apk",
-  "apk_url_fallback": "https://stiptv.xyz/STIPTV/apk/STIPTV-4K-9556-d3c4f06e357887a4.apk",
-  "apk_sha256": "d3c4f06e357887a466465d37a5205199e98d629da5e48121e3caffdaf7a72a06",
-  "apk_size": 86339812,
+  "apk_url_fallback": "https://stiptv.xyz/STIPTV/apk/STIPTV-4K-9565-e1973d5cc6df9b3f.apk",
+  "apk_sha256": "e1973d5cc6df9b3ffacabcfd522b121a753c555738771396d58b12a171475553",
+  "apk_size": 52116072,
   "signer_sha256": "a40da80a59d170caa950cf15c18c454d47a39b26989d8b640ecd745ba71bf5dc",
   "min_sdk": 21,
-  "release_notes": ""
+  "release_notes": "Build 9565 (v152): zero-error OTA updater, Smart 4K Buffer, Ma\u00e7 Tekrarlar\u0131, semi-crash guards & aggregate watch telemetry."
 }
