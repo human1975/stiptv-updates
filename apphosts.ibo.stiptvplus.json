@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "enabled": true,
-  "release_id": "9566-643cda1f1b08a8ac156ed168ead3afecf0e93821fad1d15c2405b9e2662b71e8",
+  "release_id": "9567-f0e91d9b469c880f4492c466e48f1ea49a130ded482dda4626236f8c20c504a6",
   "package_name": "apphosts.ibo.stiptvplus",
-  "latest_version_code": 9566,
-  "latest_version_name": "153",
-  "apk_url": "https://github.com/human1975/stiptv-updates/releases/download/v9566/STIPTV-Plus.apk",
+  "latest_version_code": 9567,
+  "latest_version_name": "154",
+  "apk_url": "https://github.com/human1975/stiptv-updates/releases/download/v9567/STIPTV-Plus.apk",
   "apk_url_backup": "https://dl.stiptv.xyz/STIPTV_UPDATE/STIPTV-Plus.apk",
-  "apk_url_fallback": "https://stiptv.xyz/STIPTV/apk/STIPTV-Plus-9566-643cda1f1b08a8ac.apk",
-  "apk_sha256": "643cda1f1b08a8ac156ed168ead3afecf0e93821fad1d15c2405b9e2662b71e8",
-  "apk_size": 50584168,
+  "apk_url_fallback": "https://stiptv.xyz/STIPTV/apk/STIPTV-Plus-9567-f0e91d9b469c880f.apk",
+  "apk_sha256": "f0e91d9b469c880f4492c466e48f1ea49a130ded482dda4626236f8c20c504a6",
+  "apk_size": 84856951,
   "signer_sha256": "a40da80a59d170caa950cf15c18c454d47a39b26989d8b640ecd745ba71bf5dc",
   "min_sdk": 21,
-  "release_notes": "v153 (Build 9566): Fixed TV top bar overlapping Categories and hero titles on Series, Movies, and Live TV across all devices."
+  "release_notes": "STIPTV Plus v154: Automatic hands-free playlist detection and auto-load on reseller Save & Push"
 }
