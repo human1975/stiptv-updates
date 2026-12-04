@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "enabled": false,
-  "release_id": "9579-693e468cd1fe602b9c1df21b1302fcfdf1e2d33257a3b458d790a9e63dd24a95",
+  "release_id": "9582-56ddbce28d99d0691a927d20a8aea884b457247686ab88ef6c9fd7f1bd2d93cf",
   "package_name": "apphosts.ibo.dawwgsportz",
-  "latest_version_code": 9579,
-  "latest_version_name": "166",
-  "apk_url": "https://github.com/human1975/stiptv-updates/releases/download/v9579/STIPTV-4K.apk",
+  "latest_version_code": 9582,
+  "latest_version_name": "169",
+  "apk_url": "https://github.com/human1975/stiptv-updates/releases/download/v9582/STIPTV-4K.apk",
   "apk_url_backup": "https://dl.stiptv.xyz/STIPTV_UPDATE/STIPTV-4K.apk",
-  "apk_url_fallback": "https://stiptv.xyz/STIPTV/apk/STIPTV-4K-9579-693e468cd1fe602b.apk",
-  "apk_sha256": "693e468cd1fe602b9c1df21b1302fcfdf1e2d33257a3b458d790a9e63dd24a95",
-  "apk_size": 86433998,
+  "apk_url_fallback": "https://stiptv.xyz/STIPTV/apk/STIPTV-4K-9582-56ddbce28d99d069.apk",
+  "apk_sha256": "56ddbce28d99d0691a927d20a8aea884b457247686ab88ef6c9fd7f1bd2d93cf",
+  "apk_size": 86442190,
   "signer_sha256": "a40da80a59d170caa950cf15c18c454d47a39b26989d8b640ecd745ba71bf5dc",
   "min_sdk": 21,
-  "release_notes": "v166 (Build 9579): Cinema-curtain split-direction Movie & Series player overlay animation across all screen densities, 1-line Cast row, mini overlay poster removed."
+  "release_notes": "v169 (Build 9582): Mobile & tablet typography normalization with Settings Text size preview, equal-size error dialogs with single-tap Change Playlist, and Live TV Playlist toggle button."
 }
