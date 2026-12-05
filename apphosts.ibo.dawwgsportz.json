@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "enabled": false,
-  "release_id": "9585-5103bf15d98e942bf2a4065b3398712124b3187a2040ccbc85e17a6d9e1e2839",
+  "release_id": "9586-211e65f8f04f513c131f2479f8f58f8c4e8e4c7e2b09b2a1a51a4816f26359e5",
   "package_name": "apphosts.ibo.dawwgsportz",
-  "latest_version_code": 9585,
-  "latest_version_name": "172",
-  "apk_url": "https://github.com/human1975/stiptv-updates/releases/download/v9585/STIPTV-4K.apk",
+  "latest_version_code": 9586,
+  "latest_version_name": "173",
+  "apk_url": "https://github.com/human1975/stiptv-updates/releases/download/v9586/STIPTV-4K.apk",
   "apk_url_backup": "https://dl.stiptv.xyz/STIPTV_UPDATE/STIPTV-4K.apk",
-  "apk_url_fallback": "https://stiptv.xyz/STIPTV/apk/STIPTV-4K-9585-5103bf15d98e942b.apk",
-  "apk_sha256": "5103bf15d98e942bf2a4065b3398712124b3187a2040ccbc85e17a6d9e1e2839",
-  "apk_size": 86442190,
+  "apk_url_fallback": "https://stiptv.xyz/STIPTV/apk/STIPTV-4K-9586-211e65f8f04f513c.apk",
+  "apk_sha256": "211e65f8f04f513c131f2479f8f58f8c4e8e4c7e2b09b2a1a51a4816f26359e5",
+  "apk_size": 52181695,
   "signer_sha256": "a40da80a59d170caa950cf15c18c454d47a39b26989d8b640ecd745ba71bf5dc",
   "min_sdk": 21,
-  "release_notes": "v172 (Build 9585): Fixed Cloudflare HTTP 520 series loading, prevented SmartNet proxy from hijacking IPTV live streams, cleaned Download Level screen, added mobile/tablet Live Playlist toggle."
+  "release_notes": "Fix Live TV 5-10s repeat loops on reconnect, continuous live socket draining, and safe High Buffer slowdown cap across all devices."
 }
