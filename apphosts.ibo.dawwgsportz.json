@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "enabled": false,
-  "release_id": "9586-211e65f8f04f513c131f2479f8f58f8c4e8e4c7e2b09b2a1a51a4816f26359e5",
+  "release_id": "9587-64c6740b9663c74cbde1dff9e4972fd136106d691200fe7426da879de1b842dc",
   "package_name": "apphosts.ibo.dawwgsportz",
-  "latest_version_code": 9586,
-  "latest_version_name": "173",
-  "apk_url": "https://github.com/human1975/stiptv-updates/releases/download/v9586/STIPTV-4K.apk",
+  "latest_version_code": 9587,
+  "latest_version_name": "174",
+  "apk_url": "https://github.com/human1975/stiptv-updates/releases/download/v9587/STIPTV-4K.apk",
   "apk_url_backup": "https://dl.stiptv.xyz/STIPTV_UPDATE/STIPTV-4K.apk",
-  "apk_url_fallback": "https://stiptv.xyz/STIPTV/apk/STIPTV-4K-9586-211e65f8f04f513c.apk",
-  "apk_sha256": "211e65f8f04f513c131f2479f8f58f8c4e8e4c7e2b09b2a1a51a4816f26359e5",
-  "apk_size": 52181695,
+  "apk_url_fallback": "https://stiptv.xyz/STIPTV/apk/STIPTV-4K-9587-64c6740b9663c74c.apk",
+  "apk_sha256": "64c6740b9663c74cbde1dff9e4972fd136106d691200fe7426da879de1b842dc",
+  "apk_size": 52185791,
   "signer_sha256": "a40da80a59d170caa950cf15c18c454d47a39b26989d8b640ecd745ba71bf5dc",
   "min_sdk": 21,
-  "release_notes": "Fix Live TV 5-10s repeat loops on reconnect, continuous live socket draining, and safe High Buffer slowdown cap across all devices."
+  "release_notes": "Instant, smooth switching between Live TV, Movies, and Series with background category pre-warming and zero-delay transitions."
 }
