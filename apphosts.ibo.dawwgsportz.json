@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "enabled": false,
-  "release_id": "9595-24080f90ed23cfd6a42f863aed5d7dd8d3ae529e81326061c960c5a9dd4da572",
+  "release_id": "9596-c1c2f63d4f5d21541ebf639a67d916b267fb36c515014599c0cef9713d948450",
   "package_name": "apphosts.ibo.dawwgsportz",
-  "latest_version_code": 9595,
-  "latest_version_name": "182",
-  "apk_url": "https://github.com/human1975/stiptv-updates/releases/download/v9595/STIPTV-4K.apk",
+  "latest_version_code": 9596,
+  "latest_version_name": "183",
+  "apk_url": "https://github.com/human1975/stiptv-updates/releases/download/v9596/STIPTV-4K.apk",
   "apk_url_backup": "https://dl.stiptv.xyz/STIPTV_UPDATE/STIPTV-4K.apk",
-  "apk_url_fallback": "https://stiptv.xyz/STIPTV/apk/STIPTV-4K-9595-24080f90ed23cfd6.apk",
-  "apk_sha256": "24080f90ed23cfd6a42f863aed5d7dd8d3ae529e81326061c960c5a9dd4da572",
+  "apk_url_fallback": "https://stiptv.xyz/STIPTV/apk/STIPTV-4K-9596-c1c2f63d4f5d2154.apk",
+  "apk_sha256": "c1c2f63d4f5d21541ebf639a67d916b267fb36c515014599c0cef9713d948450",
   "apk_size": 52267711,
   "signer_sha256": "a40da80a59d170caa950cf15c18c454d47a39b26989d8b640ecd745ba71bf5dc",
   "min_sdk": 21,
-  "release_notes": "STIPTV 4K v182 (9595): Sports Guide with 48h timezone-aware schedules, 8-country broadcasters, and continuously scrolling info bar (livesporttv.com, sport-tv-guide.live, liveonsat.com); realistic 3D spinning soccer ball focus animation on Home; red STIPTV header & bold titles on Movie/Series Info & pause screens; fixed player Up D-pad navigation to top Back button."
+  "release_notes": "STIPTV 4K v183 (9596): Continuously animated radar-ring Search icon across Home, Live TV, Movies, and Series matching Watch Tonight spin speed; Sports Guide 48h schedules & scrolling info bar (livesporttv.com, sport-tv-guide.live, liveonsat.com); realistic 3D spinning soccer ball focus animation; red STIPTV brand headers & bold VOD titles; fixed player Up D-pad navigation."
 }
