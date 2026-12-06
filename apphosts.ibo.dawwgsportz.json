@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "enabled": false,
-  "release_id": "9602-eabc1f93abfd3ca126cc1d1ffd8676b5fd361bf3bfc77e77a268a7a18bddef4a",
+  "release_id": "9603-3fb279bb32ddeca09e3219ec6b6cf74acd18376f7f650e235e6ec4159e57ed82",
   "package_name": "apphosts.ibo.dawwgsportz",
-  "latest_version_code": 9602,
-  "latest_version_name": "189",
-  "apk_url": "https://github.com/human1975/stiptv-updates/releases/download/v9602/STIPTV-4K.apk",
+  "latest_version_code": 9603,
+  "latest_version_name": "190",
+  "apk_url": "https://github.com/human1975/stiptv-updates/releases/download/v9603/STIPTV-4K.apk",
   "apk_url_backup": "https://dl.stiptv.xyz/STIPTV_UPDATE/STIPTV-4K.apk",
-  "apk_url_fallback": "https://stiptv.xyz/STIPTV/apk/STIPTV-4K-9602-eabc1f93abfd3ca1.apk",
-  "apk_sha256": "eabc1f93abfd3ca126cc1d1ffd8676b5fd361bf3bfc77e77a268a7a18bddef4a",
+  "apk_url_fallback": "https://stiptv.xyz/STIPTV/apk/STIPTV-4K-9603-3fb279bb32ddeca0.apk",
+  "apk_sha256": "3fb279bb32ddeca09e3219ec6b6cf74acd18376f7f650e235e6ec4159e57ed82",
   "apk_size": 52279999,
   "signer_sha256": "a40da80a59d170caa950cf15c18c454d47a39b26989d8b640ecd745ba71bf5dc",
   "min_sdk": 21,
-  "release_notes": "STIPTV 4K v189 (9602): Tight text-hugging rounded subtitle background across all devices and Subtitle Settings; compact symmetric white animated Search button; Live TV anti-black-flash & preview freeze protection; localized loading banners; automatic Save Edit playlist sync."
+  "release_notes": "STIPTV 4K v190 (9603): Live checkerboard opacity preview stage and instant background repaint in Subtitle Settings; tight text-hugging rounded subtitle background across all devices; compact symmetric white animated Search button; Live TV anti-black-flash & preview freeze protection; localized loading banners; automatic Save Edit playlist sync."
 }
