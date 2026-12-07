@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "enabled": false,
-  "release_id": "9605-883beadbd29cc61b5d039fb69908568ab01f5b1057d2f0818824010dd181c89b",
+  "release_id": "9606-1771831e2b4caf083de9abe69cba5396df3d355e73e596865d515ec2b971e500",
   "package_name": "apphosts.ibo.dawwgsportz",
-  "latest_version_code": 9605,
-  "latest_version_name": "192",
-  "apk_url": "https://github.com/human1975/stiptv-updates/releases/download/v9605/STIPTV-4K.apk",
+  "latest_version_code": 9606,
+  "latest_version_name": "193",
+  "apk_url": "https://github.com/human1975/stiptv-updates/releases/download/v9606/STIPTV-4K.apk",
   "apk_url_backup": "https://dl.stiptv.xyz/STIPTV_UPDATE/STIPTV-4K.apk",
-  "apk_url_fallback": "https://stiptv.xyz/STIPTV/apk/STIPTV-4K-9605-883beadbd29cc61b.apk",
-  "apk_sha256": "883beadbd29cc61b5d039fb69908568ab01f5b1057d2f0818824010dd181c89b",
-  "apk_size": 52284095,
+  "apk_url_fallback": "https://stiptv.xyz/STIPTV/apk/STIPTV-4K-9606-1771831e2b4caf08.apk",
+  "apk_sha256": "1771831e2b4caf083de9abe69cba5396df3d355e73e596865d515ec2b971e500",
+  "apk_size": 52288191,
   "signer_sha256": "a40da80a59d170caa950cf15c18c454d47a39b26989d8b640ecd745ba71bf5dc",
   "min_sdk": 21,
-  "release_notes": "v192 (Build 9605): Fix SmartNet OkHttp open-response crash, add self-healing corrupt Realm recovery, cache TV/mobile profile checks to eliminate 60fps UI ANR, and move MediaCodecList diagnostics off the main UI thread."
+  "release_notes": "v193 (Build 9606): Universal Android tablet typography & layout upgrade (sw>=600dp) across Home, unified Recently Played TV channel cards, and ~2x larger 16:9 Series Episodes & Movie/Series Info details."
 }
