@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "enabled": false,
-  "release_id": "9604-8fc99a53f3350b4df60d1475c57866bc36e305558219ef2954bde9baa872d2f2",
+  "release_id": "9605-883beadbd29cc61b5d039fb69908568ab01f5b1057d2f0818824010dd181c89b",
   "package_name": "apphosts.ibo.dawwgsportz",
-  "latest_version_code": 9604,
-  "latest_version_name": "191",
-  "apk_url": "https://github.com/human1975/stiptv-updates/releases/download/v9604/STIPTV-4K.apk",
+  "latest_version_code": 9605,
+  "latest_version_name": "192",
+  "apk_url": "https://github.com/human1975/stiptv-updates/releases/download/v9605/STIPTV-4K.apk",
   "apk_url_backup": "https://dl.stiptv.xyz/STIPTV_UPDATE/STIPTV-4K.apk",
-  "apk_url_fallback": "https://stiptv.xyz/STIPTV/apk/STIPTV-4K-9604-8fc99a53f3350b4d.apk",
-  "apk_sha256": "8fc99a53f3350b4df60d1475c57866bc36e305558219ef2954bde9baa872d2f2",
+  "apk_url_fallback": "https://stiptv.xyz/STIPTV/apk/STIPTV-4K-9605-883beadbd29cc61b.apk",
+  "apk_sha256": "883beadbd29cc61b5d039fb69908568ab01f5b1057d2f0818824010dd181c89b",
   "apk_size": 52284095,
   "signer_sha256": "a40da80a59d170caa950cf15c18c454d47a39b26989d8b640ecd745ba71bf5dc",
   "min_sdk": 21,
-  "release_notes": "STIPTV 4K v191 (9604): Always focus Home button when returning to Home from Live TV, Movies, or Series; live checkerboard opacity preview in Subtitle Settings; tight text-hugging rounded subtitle backgrounds; compact symmetric white animated Search button; Live TV anti-black-flash & preview freeze protection."
+  "release_notes": "v192 (Build 9605): Fix SmartNet OkHttp open-response crash, add self-healing corrupt Realm recovery, cache TV/mobile profile checks to eliminate 60fps UI ANR, and move MediaCodecList diagnostics off the main UI thread."
 }
