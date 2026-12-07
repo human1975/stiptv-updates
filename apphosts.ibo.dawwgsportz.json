@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "enabled": false,
-  "release_id": "9607-7deac0ab5e76786f90b27e328af3fd19cb2f021c528e130f0715485240f87660",
+  "release_id": "9608-87f6629132cf9da0f72b6550c29374bfba9c468314035fdb1d9cea63d3b1d2c5",
   "package_name": "apphosts.ibo.dawwgsportz",
-  "latest_version_code": 9607,
-  "latest_version_name": "194",
-  "apk_url": "https://github.com/human1975/stiptv-updates/releases/download/v9607/STIPTV-4K.apk",
+  "latest_version_code": 9608,
+  "latest_version_name": "195",
+  "apk_url": "https://github.com/human1975/stiptv-updates/releases/download/v9608/STIPTV-4K.apk",
   "apk_url_backup": "https://dl.stiptv.xyz/STIPTV_UPDATE/STIPTV-4K.apk",
-  "apk_url_fallback": "https://stiptv.xyz/STIPTV/apk/STIPTV-4K-9607-7deac0ab5e76786f.apk",
-  "apk_sha256": "7deac0ab5e76786f90b27e328af3fd19cb2f021c528e130f0715485240f87660",
-  "apk_size": 52288191,
+  "apk_url_fallback": "https://stiptv.xyz/STIPTV/apk/STIPTV-4K-9608-87f6629132cf9da0.apk",
+  "apk_sha256": "87f6629132cf9da0f72b6550c29374bfba9c468314035fdb1d9cea63d3b1d2c5",
+  "apk_size": 52312767,
   "signer_sha256": "a40da80a59d170caa950cf15c18c454d47a39b26989d8b640ecd745ba71bf5dc",
   "min_sdk": 21,
-  "release_notes": "v194 (Build 9607): Move UpdateSupport.reconcileAsync SharedPreferences read off the main thread at startup and replace LiveActivity.bindFavRail 30k-row UI loop with zero-allocation native Realm filtering + O(1) selection lookup."
+  "release_notes": "v195 (Build 9608): Universal capability-based Smart TV voice search across all search screens, Android 11+ speech visibility queries, dedicated speech recognizer priority (fixes Mi Box reboot), app-language speech recognition without forced en-US lock, and Clear (X) button next to microphone/Search."
 }
