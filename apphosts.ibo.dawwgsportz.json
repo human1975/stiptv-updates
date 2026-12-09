@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "enabled": false,
-  "release_id": "9625-38f8ae9008423a21d8a8e4dc5ddc447b85ca345844f83cdebe8f3fa4f3cfa2f4",
+  "release_id": "9626-32e30ee26924e85855286cf6fb831c539bf384420c0257bfa53d5b1950deec75",
   "package_name": "apphosts.ibo.dawwgsportz",
-  "latest_version_code": 9625,
-  "latest_version_name": "212",
-  "apk_url": "https://github.com/human1975/stiptv-updates/releases/download/v9625/STIPTV-4K.apk",
+  "latest_version_code": 9626,
+  "latest_version_name": "213",
+  "apk_url": "https://github.com/human1975/stiptv-updates/releases/download/v9626/STIPTV-4K.apk",
   "apk_url_backup": "https://dl.stiptv.xyz/STIPTV_UPDATE/STIPTV-4K.apk",
-  "apk_url_fallback": "https://stiptv.xyz/STIPTV/apk/STIPTV-4K-9625-38f8ae9008423a21.apk",
-  "apk_sha256": "38f8ae9008423a21d8a8e4dc5ddc447b85ca345844f83cdebe8f3fa4f3cfa2f4",
-  "apk_size": 52337343,
+  "apk_url_fallback": "https://stiptv.xyz/STIPTV/apk/STIPTV-4K-9626-32e30ee26924e858.apk",
+  "apk_sha256": "32e30ee26924e85855286cf6fb831c539bf384420c0257bfa53d5b1950deec75",
+  "apk_size": 52341439,
   "signer_sha256": "a40da80a59d170caa950cf15c18c454d47a39b26989d8b640ecd745ba71bf5dc",
   "min_sdk": 21,
-  "release_notes": "v212: Compact Movies/Series browse hero with 3-line plot cap; persistent Adult PIN (0000) lock across Live TV, Movies, Series, and Search on cold starts."
+  "release_notes": "v213: Fix Home/Daily Event logo null crash (ImageLoaderJava) and move Daily Event channel matching off the main UI thread to eliminate freezes."
 }
