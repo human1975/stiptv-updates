@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "enabled": false,
-  "release_id": "9626-32e30ee26924e85855286cf6fb831c539bf384420c0257bfa53d5b1950deec75",
+  "release_id": "9627-109732a44b1642d8ceac9b01b1aeae96fcc54a27527cbe635eb77d4896a5583a",
   "package_name": "apphosts.ibo.dawwgsportz",
-  "latest_version_code": 9626,
-  "latest_version_name": "213",
-  "apk_url": "https://github.com/human1975/stiptv-updates/releases/download/v9626/STIPTV-4K.apk",
+  "latest_version_code": 9627,
+  "latest_version_name": "214",
+  "apk_url": "https://github.com/human1975/stiptv-updates/releases/download/v9627/STIPTV-4K.apk",
   "apk_url_backup": "https://dl.stiptv.xyz/STIPTV_UPDATE/STIPTV-4K.apk",
-  "apk_url_fallback": "https://stiptv.xyz/STIPTV/apk/STIPTV-4K-9626-32e30ee26924e858.apk",
-  "apk_sha256": "32e30ee26924e85855286cf6fb831c539bf384420c0257bfa53d5b1950deec75",
+  "apk_url_fallback": "https://stiptv.xyz/STIPTV/apk/STIPTV-4K-9627-109732a44b1642d8.apk",
+  "apk_sha256": "109732a44b1642d8ceac9b01b1aeae96fcc54a27527cbe635eb77d4896a5583a",
   "apk_size": 52341439,
   "signer_sha256": "a40da80a59d170caa950cf15c18c454d47a39b26989d8b640ecd745ba71bf5dc",
   "min_sdk": 21,
-  "release_notes": "v213: Fix Home/Daily Event logo null crash (ImageLoaderJava) and move Daily Event channel matching off the main UI thread to eliminate freezes."
+  "release_notes": "v214: Replace Fast.com/Netflix/IAH branding in Speed Test with clear Test Server Location (City, Country) and ISP labels."
 }
