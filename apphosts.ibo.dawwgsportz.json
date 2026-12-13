@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "enabled": false,
-  "release_id": "9632-cdbf83453d5d8860dbb28c210aa7fba5ad43fd4b587f855e7089220fad861f57",
+  "release_id": "9633-2ce18f678ac2635d5097a7b0bad390394157481415620d9af49807e0e2a7ca1d",
   "package_name": "apphosts.ibo.dawwgsportz",
-  "latest_version_code": 9632,
-  "latest_version_name": "219",
-  "apk_url": "https://github.com/human1975/stiptv-updates/releases/download/v9632/STIPTV-4K.apk",
+  "latest_version_code": 9633,
+  "latest_version_name": "220",
+  "apk_url": "https://github.com/human1975/stiptv-updates/releases/download/v9633/STIPTV-4K.apk",
   "apk_url_backup": "https://dl.stiptv.xyz/STIPTV_UPDATE/STIPTV-4K.apk",
-  "apk_url_fallback": "https://stiptv.xyz/STIPTV/apk/STIPTV-4K-9632-cdbf83453d5d8860.apk",
-  "apk_sha256": "cdbf83453d5d8860dbb28c210aa7fba5ad43fd4b587f855e7089220fad861f57",
+  "apk_url_fallback": "https://stiptv.xyz/STIPTV/apk/STIPTV-4K-9633-2ce18f678ac2635d.apk",
+  "apk_sha256": "2ce18f678ac2635d5097a7b0bad390394157481415620d9af49807e0e2a7ca1d",
   "apk_size": 52345535,
   "signer_sha256": "a40da80a59d170caa950cf15c18c454d47a39b26989d8b640ecd745ba71bf5dc",
   "min_sdk": 21,
-  "release_notes": "v219 (Build 9632): Async DVR receiver/service and Live TV startup ANR fix, PreferenceHelper null-context crash guard, accurate playlist download screen title across all devices, and app-wide automatic panel playlist delivery."
+  "release_notes": "v220 (Build 9633): Enforce Media3 RAM buffer ceiling (prioritizeTimeOverSizeThresholds=false) and physical-RAM tier caps so high-bitrate RAW/4K streams never exhaust memory on 1-2 GB TVs and boxes."
 }
