@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "enabled": false,
-  "release_id": "9629-e75f1530052198f3c7208031c760e529eeb9debcbdd2862b47c30bad3d9a5320",
+  "release_id": "9632-cdbf83453d5d8860dbb28c210aa7fba5ad43fd4b587f855e7089220fad861f57",
   "package_name": "apphosts.ibo.dawwgsportz",
-  "latest_version_code": 9629,
-  "latest_version_name": "216",
-  "apk_url": "https://github.com/human1975/stiptv-updates/releases/download/v9629/STIPTV-4K.apk",
+  "latest_version_code": 9632,
+  "latest_version_name": "219",
+  "apk_url": "https://github.com/human1975/stiptv-updates/releases/download/v9632/STIPTV-4K.apk",
   "apk_url_backup": "https://dl.stiptv.xyz/STIPTV_UPDATE/STIPTV-4K.apk",
-  "apk_url_fallback": "https://stiptv.xyz/STIPTV/apk/STIPTV-4K-9629-e75f1530052198f3.apk",
-  "apk_sha256": "e75f1530052198f3c7208031c760e529eeb9debcbdd2862b47c30bad3d9a5320",
-  "apk_size": 52341439,
+  "apk_url_fallback": "https://stiptv.xyz/STIPTV/apk/STIPTV-4K-9632-cdbf83453d5d8860.apk",
+  "apk_sha256": "cdbf83453d5d8860dbb28c210aa7fba5ad43fd4b587f855e7089220fad861f57",
+  "apk_size": 52345535,
   "signer_sha256": "a40da80a59d170caa950cf15c18c454d47a39b26989d8b640ecd745ba71bf5dc",
   "min_sdk": 21,
-  "release_notes": "v216: Move adult-category preload off the app startup thread (fixes slow-device startup freeze) and cache the video-quality label formatter."
+  "release_notes": "v219 (Build 9632): Async DVR receiver/service and Live TV startup ANR fix, PreferenceHelper null-context crash guard, accurate playlist download screen title across all devices, and app-wide automatic panel playlist delivery."
 }
