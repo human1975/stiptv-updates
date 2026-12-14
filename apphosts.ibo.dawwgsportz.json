@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "enabled": false,
-  "release_id": "9634-ab0c4c8aa3fe84d902fc8778fe803097aed5bef464079e45c0925cc73aef5773",
+  "release_id": "9640-a6f50ef6b3b9d7f4c8b50162a8d5ee8908b68ca822ccfcb58942efde255960c9",
   "package_name": "apphosts.ibo.dawwgsportz",
-  "latest_version_code": 9634,
-  "latest_version_name": "221",
-  "apk_url": "https://github.com/human1975/stiptv-updates/releases/download/v9634/STIPTV-4K.apk",
+  "latest_version_code": 9640,
+  "latest_version_name": "227",
+  "apk_url": "https://github.com/human1975/stiptv-updates/releases/download/v9640/STIPTV-4K.apk",
   "apk_url_backup": "https://dl.stiptv.xyz/STIPTV_UPDATE/STIPTV-4K.apk",
-  "apk_url_fallback": "https://stiptv.xyz/STIPTV/apk/STIPTV-4K-9634-ab0c4c8aa3fe84d9.apk",
-  "apk_sha256": "ab0c4c8aa3fe84d902fc8778fe803097aed5bef464079e45c0925cc73aef5773",
-  "apk_size": 52345535,
+  "apk_url_fallback": "https://stiptv.xyz/STIPTV/apk/STIPTV-4K-9640-a6f50ef6b3b9d7f4.apk",
+  "apk_sha256": "a6f50ef6b3b9d7f4c8b50162a8d5ee8908b68ca822ccfcb58942efde255960c9",
+  "apk_size": 52357823,
   "signer_sha256": "a40da80a59d170caa950cf15c18c454d47a39b26989d8b640ecd745ba71bf5dc",
   "min_sdk": 21,
-  "release_notes": "v221 (Build 9634): Official Square Okio SegmentPool locking fix for concurrent Live TV ArrayIndexOutOfBoundsException crashes (#207/#251/#254), and official Realm executeTransactionAsync offload for large-catalog favorite/resume restoration (#210)."
+  "release_notes": "STIPTV 4K v227 (Build 9640): Series resume/Up Next & inline Watched/Last Watched/Resume/Up Next badges, 10s Playing Next Episode countdown on TV & Mobile, STIPTV 4K vector logo in VOD player overlays, durable per-series watch state across shows, and TCL/Android TV Live TV freeze & Back-key fix."
 }
