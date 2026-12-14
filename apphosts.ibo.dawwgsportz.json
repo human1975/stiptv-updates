@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "enabled": false,
-  "release_id": "9640-a6f50ef6b3b9d7f4c8b50162a8d5ee8908b68ca822ccfcb58942efde255960c9",
+  "release_id": "9641-96f7fcd995aae52c5033e5704c02422767f375e7dabb5eccd7e05a6af1638436",
   "package_name": "apphosts.ibo.dawwgsportz",
-  "latest_version_code": 9640,
-  "latest_version_name": "227",
-  "apk_url": "https://github.com/human1975/stiptv-updates/releases/download/v9640/STIPTV-4K.apk",
+  "latest_version_code": 9641,
+  "latest_version_name": "228",
+  "apk_url": "https://github.com/human1975/stiptv-updates/releases/download/v9641/STIPTV-4K.apk",
   "apk_url_backup": "https://dl.stiptv.xyz/STIPTV_UPDATE/STIPTV-4K.apk",
-  "apk_url_fallback": "https://stiptv.xyz/STIPTV/apk/STIPTV-4K-9640-a6f50ef6b3b9d7f4.apk",
-  "apk_sha256": "a6f50ef6b3b9d7f4c8b50162a8d5ee8908b68ca822ccfcb58942efde255960c9",
-  "apk_size": 52357823,
+  "apk_url_fallback": "https://stiptv.xyz/STIPTV/apk/STIPTV-4K-9641-96f7fcd995aae52c.apk",
+  "apk_sha256": "96f7fcd995aae52c5033e5704c02422767f375e7dabb5eccd7e05a6af1638436",
+  "apk_size": 86642894,
   "signer_sha256": "a40da80a59d170caa950cf15c18c454d47a39b26989d8b640ecd745ba71bf5dc",
   "min_sdk": 21,
-  "release_notes": "STIPTV 4K v227 (Build 9640): Series resume/Up Next & inline Watched/Last Watched/Resume/Up Next badges, 10s Playing Next Episode countdown on TV & Mobile, STIPTV 4K vector logo in VOD player overlays, durable per-series watch state across shows, and TCL/Android TV Live TV freeze & Back-key fix."
+  "release_notes": "v228: Light theme default with unified top nav bar (Search, More drawer, Themes switcher, capsule avatar), translucent glass nav buttons, Series episode podium elevation with pulsing ring, mobile/tablet Series Info back-navigation fixes, and Fire Stick/TV playback freeze (150% CPU / RAM loop) fix."
 }
