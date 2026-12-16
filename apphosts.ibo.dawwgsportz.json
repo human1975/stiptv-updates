@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "enabled": false,
-  "release_id": "9642-695e24d665f453a56913912a0368b8356ca617bf86d8d60a58a157d79c1260bc",
+  "release_id": "9648-08228b9553152ffbc9b3e700818fe0081639de2d6604e4c730f5d7ef36d7176d",
   "package_name": "apphosts.ibo.dawwgsportz",
-  "latest_version_code": 9642,
-  "latest_version_name": "229",
-  "apk_url": "https://github.com/human1975/stiptv-updates/releases/download/v9642/STIPTV-4K.apk",
+  "latest_version_code": 9648,
+  "latest_version_name": "235",
+  "apk_url": "https://github.com/human1975/stiptv-updates/releases/download/v9648/STIPTV-4K.apk",
   "apk_url_backup": "https://dl.stiptv.xyz/STIPTV_UPDATE/STIPTV-4K.apk",
-  "apk_url_fallback": "https://stiptv.xyz/STIPTV/apk/STIPTV-4K-9642-695e24d665f453a5.apk",
-  "apk_sha256": "695e24d665f453a56913912a0368b8356ca617bf86d8d60a58a157d79c1260bc",
-  "apk_size": 86655182,
+  "apk_url_fallback": "https://stiptv.xyz/STIPTV/apk/STIPTV-4K-9648-08228b9553152ffb.apk",
+  "apk_sha256": "08228b9553152ffbc9b3e700818fe0081639de2d6604e4c730f5d7ef36d7176d",
+  "apk_size": 83599273,
   "signer_sha256": "a40da80a59d170caa950cf15c18c454d47a39b26989d8b640ecd745ba71bf5dc",
   "min_sdk": 21,
-  "release_notes": "v229: Full CPU/RAM stability cleanup, StMate-tuned VOD rebuffer & HD single-worker guard, Light theme default on install & update with bottom-left glass Sports Guide and overscan-safe bottom dock, permanent Continue Watching 4-column grid alignment fix, and Movies/Series poster rating fix."
+  "release_notes": "v235: New Portrait-first mobile & Foldable UI with 1-tap fullscreen switching, unified top banner with centered pulsing Messages alert and avatar Playlist menu, fixed Live TV channel stepping + smooth top auto-scroll, localized Catch Up badges, live VOD loading telemetry (Mbps/MB), portrait utility polish, category scroll hints, and Chinese TV box keyboard/remote search fixes."
 }
