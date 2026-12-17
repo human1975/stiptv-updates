@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "enabled": false,
-  "release_id": "9649-f4ad8f4f670402cf19be12b4028ca755a3692e0b13b6db8bb53eda41980c06d4",
+  "release_id": "9649-002fbe9c3dca606f95aa5cca4db9d5b7fc6764bb65bd7d8f1dc3e4049340bb9a",
   "package_name": "apphosts.ibo.dawwgsportz",
   "latest_version_code": 9649,
   "latest_version_name": "236",
   "apk_url": "https://github.com/human1975/stiptv-updates/releases/download/v9649/STIPTV-4K.apk",
   "apk_url_backup": "https://dl.stiptv.xyz/STIPTV_UPDATE/STIPTV-4K.apk",
-  "apk_url_fallback": "https://stiptv.xyz/STIPTV/apk/STIPTV-4K-9649-f4ad8f4f670402cf.apk",
-  "apk_sha256": "f4ad8f4f670402cf19be12b4028ca755a3692e0b13b6db8bb53eda41980c06d4",
-  "apk_size": 50973223,
+  "apk_url_fallback": "https://stiptv.xyz/STIPTV/apk/STIPTV-4K-9649-002fbe9c3dca606f.apk",
+  "apk_sha256": "002fbe9c3dca606f95aa5cca4db9d5b7fc6764bb65bd7d8f1dc3e4049340bb9a",
+  "apk_size": 50969127,
   "signer_sha256": "a40da80a59d170caa950cf15c18c454d47a39b26989d8b640ecd745ba71bf5dc",
   "min_sdk": 21,
-  "release_notes": "v236 (9649): Authoritative Save & Push playlist sync + exact active playlist_position sync on auto-connect + verified CloudFavoritesSync"
+  "release_notes": "Per-MAC cloud Series watch history sync and unified persistent Movie/Series rating verification across TV, Tablet, and Mobile."
 }
