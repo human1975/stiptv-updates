@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "enabled": false,
-  "release_id": "9649-cf665153a7aced90d163921b44b01809728922d3f4f096683469eda217267bb2",
+  "release_id": "9650-07d78dc8fb5d06b9abfb401c23b862f2d94fa21cc469e2392ba790e5d55e8035",
   "package_name": "apphosts.ibo.dawwgsportz",
-  "latest_version_code": 9649,
-  "latest_version_name": "236",
-  "apk_url": "https://github.com/human1975/stiptv-updates/releases/download/v9649/STIPTV-4K.apk",
+  "latest_version_code": 9650,
+  "latest_version_name": "237",
+  "apk_url": "https://github.com/human1975/stiptv-updates/releases/download/v9650/STIPTV-4K.apk",
   "apk_url_backup": "https://dl.stiptv.xyz/STIPTV_UPDATE/STIPTV-4K.apk",
-  "apk_url_fallback": "https://stiptv.xyz/STIPTV/apk/STIPTV-4K-9649-cf665153a7aced90.apk",
-  "apk_sha256": "cf665153a7aced90d163921b44b01809728922d3f4f096683469eda217267bb2",
-  "apk_size": 50969127,
+  "apk_url_fallback": "https://stiptv.xyz/STIPTV/apk/STIPTV-4K-9650-07d78dc8fb5d06b9.apk",
+  "apk_sha256": "07d78dc8fb5d06b9abfb401c23b862f2d94fa21cc469e2392ba790e5d55e8035",
+  "apk_size": 50977319,
   "signer_sha256": "a40da80a59d170caa950cf15c18c454d47a39b26989d8b640ecd745ba71bf5dc",
   "min_sdk": 21,
-  "release_notes": "Downloader test build (CF665153): Safe ANR/privacy cache fixes (HistoryPrivacy version-keyed cache, VodBrowseSpeed 150ms dynamic refresh coalescing), BG_RETURN_TO_INFO telemetry cleanup, and API 30+ native-exit trace capture on top of EPG Time Shift EN/TR/ES/HE, universal instant connection teardown, ON_DESTROY ghost-audio fix, and Live Exit Yes default."
+  "release_notes": "v237 (9650): Unified TV + Tablet UI (permanent rule), enlarged 48dp/14sp TV & Tablet top bar, equalized 56dp bottom dock, Tablet Live TV touchscreen toggle & Timeshift button, Tablet ChangePlaylist back button, single-line Welcome MAC pill, and portrait playlist card polish. Downloader-only test push (live OTA stays on 9566)."
 }
