@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "enabled": false,
-  "release_id": "9653-e12b4bd57c1ed25fffe86b95f4a5abc466459f94df30c065751807c7417acf33",
+  "release_id": "9654-8fefd10641c600017f1b162bf0451ef576d0151401c1ecb3eda9bbc5d5d320ec",
   "package_name": "apphosts.ibo.dawwgsportz",
-  "latest_version_code": 9653,
-  "latest_version_name": "240",
-  "apk_url": "https://github.com/human1975/stiptv-updates/releases/download/v9653/STIPTV-4K.apk",
+  "latest_version_code": 9654,
+  "latest_version_name": "241",
+  "apk_url": "https://github.com/human1975/stiptv-updates/releases/download/v9654/STIPTV-4K.apk",
   "apk_url_backup": "https://dl.stiptv.xyz/STIPTV_UPDATE/STIPTV-4K.apk",
-  "apk_url_fallback": "https://stiptv.xyz/STIPTV/apk/STIPTV-4K-9653-e12b4bd57c1ed25f.apk",
-  "apk_sha256": "e12b4bd57c1ed25fffe86b95f4a5abc466459f94df30c065751807c7417acf33",
-  "apk_size": 51001895,
+  "apk_url_fallback": "https://stiptv.xyz/STIPTV/apk/STIPTV-4K-9654-8fefd10641c60001.apk",
+  "apk_sha256": "8fefd10641c600017f1b162bf0451ef576d0151401c1ecb3eda9bbc5d5d320ec",
+  "apk_size": 51010087,
   "signer_sha256": "a40da80a59d170caa950cf15c18c454d47a39b26989d8b640ecd745ba71bf5dc",
   "min_sdk": 21,
-  "release_notes": "v240 (9653): Single-pass streaming EPG indexer with 6h SQLite cache, exact per-channel EPG isolation, compact regional backup EPG feeds (US/UK/TR/IL/ZA), Settings Clear Cache & Reload, and stability hardening."
+  "release_notes": "Eliminated Live TV Back-key & startup freezes via lock-free recording reminder and cached filters, plus full 4-language update permission guidance."
 }
