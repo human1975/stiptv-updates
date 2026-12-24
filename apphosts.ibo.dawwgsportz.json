@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "enabled": false,
-  "release_id": "9660-eae8ce37f632a6c4429005249e5280584f993099ae3f189a574c8ddf9b2cb885",
+  "release_id": "9661-7b0512d7e06f1244dafa27e05fb3996bec39d7095ff11cfe447b37abfca75aa8",
   "package_name": "apphosts.ibo.dawwgsportz",
-  "latest_version_code": 9660,
-  "latest_version_name": "247",
-  "apk_url": "https://github.com/human1975/stiptv-updates/releases/download/v9660/STIPTV-4K.apk",
+  "latest_version_code": 9661,
+  "latest_version_name": "248",
+  "apk_url": "https://github.com/human1975/stiptv-updates/releases/download/v9661/STIPTV-4K.apk",
   "apk_url_backup": "https://dl.stiptv.xyz/STIPTV_UPDATE/STIPTV-4K.apk",
-  "apk_url_fallback": "https://stiptv.xyz/STIPTV/apk/STIPTV-4K-9660-eae8ce37f632a6c4.apk",
-  "apk_sha256": "eae8ce37f632a6c4429005249e5280584f993099ae3f189a574c8ddf9b2cb885",
+  "apk_url_fallback": "https://stiptv.xyz/STIPTV/apk/STIPTV-4K-9661-7b0512d7e06f1244.apk",
+  "apk_sha256": "7b0512d7e06f1244dafa27e05fb3996bec39d7095ff11cfe447b37abfca75aa8",
   "apk_size": 51051047,
   "signer_sha256": "a40da80a59d170caa950cf15c18c454d47a39b26989d8b640ecd745ba71bf5dc",
   "min_sdk": 21,
-  "release_notes": "v247: Fixed Chinese AOSP TV box hardware detection, unmapped IR D-pad keys, mobile Live remote Timeshift, Timeshift session survival across background/resume, sloppy Content-Type TS handling, and clear Timeshift status messages."
+  "release_notes": "v248: Force MPEG-TS (.ts) for all Xtream live streams across TV, boxes, tablet and mobile; remove HLS/TS toggle from Settings while preserving ExoPlayer HLS (.m3u8) playback engine for M3U and server-redirected streams."
 }
