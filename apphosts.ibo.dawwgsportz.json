@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "enabled": false,
-  "release_id": "9661-7b0512d7e06f1244dafa27e05fb3996bec39d7095ff11cfe447b37abfca75aa8",
+  "release_id": "9662-121efd18a79b71c4d6a2b8b8378ea4fb0e590d7ab7d9fc31e752074a54f4ae11",
   "package_name": "apphosts.ibo.dawwgsportz",
-  "latest_version_code": 9661,
-  "latest_version_name": "248",
-  "apk_url": "https://github.com/human1975/stiptv-updates/releases/download/v9661/STIPTV-4K.apk",
+  "latest_version_code": 9662,
+  "latest_version_name": "249",
+  "apk_url": "https://github.com/human1975/stiptv-updates/releases/download/v9662/STIPTV-4K.apk",
   "apk_url_backup": "https://dl.stiptv.xyz/STIPTV_UPDATE/STIPTV-4K.apk",
-  "apk_url_fallback": "https://stiptv.xyz/STIPTV/apk/STIPTV-4K-9661-7b0512d7e06f1244.apk",
-  "apk_sha256": "7b0512d7e06f1244dafa27e05fb3996bec39d7095ff11cfe447b37abfca75aa8",
-  "apk_size": 51051047,
+  "apk_url_fallback": "https://stiptv.xyz/STIPTV/apk/STIPTV-4K-9662-121efd18a79b71c4.apk",
+  "apk_sha256": "121efd18a79b71c4d6a2b8b8378ea4fb0e590d7ab7d9fc31e752074a54f4ae11",
+  "apk_size": 51055143,
   "signer_sha256": "a40da80a59d170caa950cf15c18c454d47a39b26989d8b640ecd745ba71bf5dc",
   "min_sdk": 21,
-  "release_notes": "v248: Force MPEG-TS (.ts) for all Xtream live streams across TV, boxes, tablet and mobile; remove HLS/TS toggle from Settings while preserving ExoPlayer HLS (.m3u8) playback engine for M3U and server-redirected streams."
+  "release_notes": "v249: Localize Live Timeshift overlay, top status card, portrait banner, Settings card, and toasts into English, Turkish, Spanish, and Hebrew (TV) with RTL-safe clocks and clip-free compact phone-portrait HUD layout."
 }
