@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "enabled": false,
-  "release_id": "9663-9a08729b31ce730a305671fd3677e8739ed49d6b6cfb2fe0ef1221d8ebbe9796",
+  "release_id": "9664-ea46dc992072b341ca53ea07ec85834907ea85c56a2ada6054357e080f921623",
   "package_name": "apphosts.ibo.dawwgsportz",
-  "latest_version_code": 9663,
-  "latest_version_name": "250",
-  "apk_url": "https://github.com/human1975/stiptv-updates/releases/download/v9663/STIPTV-4K.apk",
+  "latest_version_code": 9664,
+  "latest_version_name": "251",
+  "apk_url": "https://github.com/human1975/stiptv-updates/releases/download/v9664/STIPTV-4K.apk",
   "apk_url_backup": "https://dl.stiptv.xyz/STIPTV_UPDATE/STIPTV-4K.apk",
-  "apk_url_fallback": "https://stiptv.xyz/STIPTV/apk/STIPTV-4K-9663-9a08729b31ce730a.apk",
-  "apk_sha256": "9a08729b31ce730a305671fd3677e8739ed49d6b6cfb2fe0ef1221d8ebbe9796",
+  "apk_url_fallback": "https://stiptv.xyz/STIPTV/apk/STIPTV-4K-9664-ea46dc992072b341.apk",
+  "apk_sha256": "ea46dc992072b341ca53ea07ec85834907ea85c56a2ada6054357e080f921623",
   "apk_size": 51055143,
   "signer_sha256": "a40da80a59d170caa950cf15c18c454d47a39b26989d8b640ecd745ba71bf5dc",
   "min_sdk": 21,
-  "release_notes": "v250: Eliminate Android 11/OnePlus startup main-thread stall in SilentRefresh by replacing ActivityManager.getRunningAppProcesses() IPC with cached zero-IPC process name lookup (API 28+ Application.getProcessName / /proc/self/cmdline)."
+  "release_notes": "v251: Show real item counts on Adult categories and include them in All total badges across Live TV, Movies, and Series without altering PIN lock or adult filtering in All lists, Search, Home, Recently Added, or Today's Pick."
 }
