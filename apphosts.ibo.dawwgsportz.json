@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "enabled": false,
-  "release_id": "9665-5616bc30ab5f8c06fac70e3b533600db67c121a1dc987de639fc270bce622fbf",
+  "release_id": "9667-f2ee9652a1b8cf9430c7fb3725b7ec02b92a3cc94b8005802203be32c371dc96",
   "package_name": "apphosts.ibo.dawwgsportz",
-  "latest_version_code": 9665,
-  "latest_version_name": "252",
-  "apk_url": "https://github.com/human1975/stiptv-updates/releases/download/v9665/STIPTV-4K.apk",
+  "latest_version_code": 9667,
+  "latest_version_name": "254",
+  "apk_url": "https://github.com/human1975/stiptv-updates/releases/download/v9667/STIPTV-4K.apk",
   "apk_url_backup": "https://dl.stiptv.xyz/STIPTV_UPDATE/STIPTV-4K.apk",
-  "apk_url_fallback": "https://stiptv.xyz/STIPTV/apk/STIPTV-4K-9665-5616bc30ab5f8c06.apk",
-  "apk_sha256": "5616bc30ab5f8c06fac70e3b533600db67c121a1dc987de639fc270bce622fbf",
-  "apk_size": 51059239,
+  "apk_url_fallback": "https://stiptv.xyz/STIPTV/apk/STIPTV-4K-9667-f2ee9652a1b8cf94.apk",
+  "apk_sha256": "f2ee9652a1b8cf9430c7fb3725b7ec02b92a3cc94b8005802203be32c371dc96",
+  "apk_size": 51079719,
   "signer_sha256": "a40da80a59d170caa950cf15c18c454d47a39b26989d8b640ecd745ba71bf5dc",
   "min_sdk": 21,
-  "release_notes": "v252: Display device MAC address on startup/connection-error screen, add instant Retry and Playlists buttons, and ensure Back always opens the Playlists screen even offline."
+  "release_notes": "v254: Full 4-language Settings & Help Guide overhaul, automatic multi-gateway panel failover (stiptv.xyz -> argusplayer.com -> Cloudflare Worker), and universal modem/ISP security block detection."
 }
