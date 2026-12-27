@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "enabled": false,
-  "release_id": "9671-b278358401e9618d823f1d93bb61d0eece736f0fd0e8aa9daa6993f539e4e919",
+  "release_id": "9672-53a7000699365a301c8c6714fbb691abac1bad0c91f17d58b66426d7d6a31dda",
   "package_name": "apphosts.ibo.dawwgsportz",
-  "latest_version_code": 9671,
-  "latest_version_name": "258",
-  "apk_url": "https://github.com/human1975/stiptv-updates/releases/download/v9671/STIPTV-4K.apk",
+  "latest_version_code": 9672,
+  "latest_version_name": "259",
+  "apk_url": "https://github.com/human1975/stiptv-updates/releases/download/v9672/STIPTV-4K.apk",
   "apk_url_backup": "https://dl.stiptv.xyz/STIPTV_UPDATE/STIPTV-4K.apk",
-  "apk_url_fallback": "https://stiptv.xyz/STIPTV/apk/STIPTV-4K-9671-b278358401e9618d.apk",
-  "apk_sha256": "b278358401e9618d823f1d93bb61d0eece736f0fd0e8aa9daa6993f539e4e919",
+  "apk_url_fallback": "https://stiptv.xyz/STIPTV/apk/STIPTV-4K-9672-53a7000699365a30.apk",
+  "apk_sha256": "53a7000699365a301c8c6714fbb691abac1bad0c91f17d58b66426d7d6a31dda",
   "apk_size": 51087911,
   "signer_sha256": "a40da80a59d170caa950cf15c18c454d47a39b26989d8b640ecd745ba71bf5dc",
   "min_sdk": 21,
-  "release_notes": "v258: Lock modal focus and D-pad/keyboard/scroll navigation strictly to Cancel/Close during playlist update/download across all TV, Tablet, and Mobile screens; restore previous focus cleanly on close; clean up SilentRefresh state on cancel."
+  "release_notes": "v259: Strip Unicode vertical-bar catalog prefixes (e.g. MULTI |, TR |, APPLE TV |) in subtitle search so SubDL/OpenSubtitles match provider-prefixed titles, plus automatic SubDL TMDB/IMDb ID fallback when title search returns 0 results."
 }
