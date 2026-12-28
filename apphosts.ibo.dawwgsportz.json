@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "enabled": false,
-  "release_id": "9677-97b21b8414dd2a854d26affdf9e49457f86f242e7b8d2d0ea9d84433d94d09b8",
+  "release_id": "9680-2532c8723ca03eefb8210cd94865f535ce46fe96f5aa0ddd45f33a2f6e2609d0",
   "package_name": "apphosts.ibo.dawwgsportz",
-  "latest_version_code": 9677,
-  "latest_version_name": "264",
-  "apk_url": "https://github.com/human1975/stiptv-updates/releases/download/v9677/STIPTV-4K.apk",
+  "latest_version_code": 9680,
+  "latest_version_name": "267",
+  "apk_url": "https://github.com/human1975/stiptv-updates/releases/download/v9680/STIPTV-4K.apk",
   "apk_url_backup": "https://dl.stiptv.xyz/STIPTV_UPDATE/STIPTV-4K.apk",
-  "apk_url_fallback": "https://stiptv.xyz/STIPTV/apk/STIPTV-4K-9677-97b21b8414dd2a85.apk",
-  "apk_sha256": "97b21b8414dd2a854d26affdf9e49457f86f242e7b8d2d0ea9d84433d94d09b8",
-  "apk_size": 51132967,
+  "apk_url_fallback": "https://stiptv.xyz/STIPTV/apk/STIPTV-4K-9680-2532c8723ca03eef.apk",
+  "apk_sha256": "2532c8723ca03eefb8210cd94865f535ce46fe96f5aa0ddd45f33a2f6e2609d0",
+  "apk_size": 83812265,
   "signer_sha256": "a40da80a59d170caa950cf15c18c454d47a39b26989d8b640ecd745ba71bf5dc",
   "min_sdk": 21,
-  "release_notes": "v264 (9677): Universal bitrate-relative & server-capability-aware VOD buffer engine with 3.5s mid-chunk stall escape, full-speed single-worker refill, and max-wait rebuffer release guard."
+  "release_notes": "v267 (9680): Fire TV compact bottom in-app search keyboard (EN/TR/ES/HE, zero QR/overlay), modern dark-obsidian Settings Language picker with clear Apply/Cancel focus highlights, and balanced Home top/bottom button typography."
 }
