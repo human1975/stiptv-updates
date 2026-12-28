@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "enabled": false,
-  "release_id": "9675-5dd6448301c9446f70b3793f69e6db0e39fa3f8bc4817e1bf7643d7071fff7f6",
+  "release_id": "9676-85b8037e743356b9897813532d2dfac2d7a9ff66d765a9b4fe4598bd1c53551f",
   "package_name": "apphosts.ibo.dawwgsportz",
-  "latest_version_code": 9675,
-  "latest_version_name": "262",
-  "apk_url": "https://github.com/human1975/stiptv-updates/releases/download/v9675/STIPTV-4K.apk",
+  "latest_version_code": 9676,
+  "latest_version_name": "263",
+  "apk_url": "https://github.com/human1975/stiptv-updates/releases/download/v9676/STIPTV-4K.apk",
   "apk_url_backup": "https://dl.stiptv.xyz/STIPTV_UPDATE/STIPTV-4K.apk",
-  "apk_url_fallback": "https://stiptv.xyz/STIPTV/apk/STIPTV-4K-9675-5dd6448301c9446f.apk",
-  "apk_sha256": "5dd6448301c9446f70b3793f69e6db0e39fa3f8bc4817e1bf7643d7071fff7f6",
+  "apk_url_fallback": "https://stiptv.xyz/STIPTV/apk/STIPTV-4K-9676-85b8037e743356b9.apk",
+  "apk_sha256": "85b8037e743356b9897813532d2dfac2d7a9ff66d765a9b4fe4598bd1c53551f",
   "apk_size": 51132967,
   "signer_sha256": "a40da80a59d170caa950cf15c18c454d47a39b26989d8b640ecd745ba71bf5dc",
   "min_sdk": 21,
-  "release_notes": "v262 (9675): Complete 4-language (EN/TR/ES/HE) app UI localization with strict button-width preservation across Mobile, TV, DVR, PreBuffer, Updates & Sports."
+  "release_notes": "v263 (9676): VOD single-connection full-speed buffer refill, low-buffer degraded-node rotation with backoff, and progressive VOD rebuffer cushion."
 }
